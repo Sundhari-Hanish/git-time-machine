@@ -6,6 +6,12 @@ Watch any git repository grow like a living culture. Every file is a cell: it bu
 
 *The full history of [Express](https://github.com/expressjs/express), from 2009 to 2026.*
 
+
+
+**[Watch the live demo](https://sundhari-hanish.github.io/git-time-machine/)**
+
+
+
 ## Try it
 
 You need [Node.js](https://nodejs.org) 18 or newer, and git. There is nothing else to install.
