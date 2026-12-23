@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} through time</title>
+<style>{{css}}</style>
+</head>
+<body>
+<canvas id="dish" role="img" aria-label="Animated view of the repository's files growing over time"></canvas>
+<header>
+  <h1 id="repo">{{title}}</h1>
+  <p id="date"></p>
+  <p id="stats"></p>
+</header>
+<nav id="langs" aria-label="Highlight a file type"></nav>
+<aside id="card" hidden>
+  <button id="card-close" aria-label="Close">×</button>
+  <h2 id="card-name"></h2>
+  <p id="card-path"></p>
+  <canvas id="card-chart"></canvas>
+  <p id="card-facts"></p>
+</aside>
+<div id="tip" hidden></div>
+<footer>
+  <p id="caption"><span id="subject"></span><span id="author"></span></p>
+  <div id="scrub" tabindex="0" role="slider" aria-label="Position in history" aria-valuemin="0" aria-valuemax="100"><canvas id="river"></canvas></div>
+  <div id="controls">
+    <button id="play">Pause</button>
+    <button id="speed" title="Playback speed">1×</button>
+    <button id="light">Light</button>
+    <button id="save">Save video</button>
+    <span id="hint">Space plays, arrows step, scroll zooms, click a cell to follow it</span>
+  </div>
+</footer>
+<script id="data" type="text/plain">{{data}}</script>
+<script>{{js}}</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "git-time-machine",
+  "version": "1.0.0",
+  "description": "Watch any git repository grow like a living culture: files appear, swell, divide and die.",
+  "type": "module",
+  "bin": { "git-time-machine": "src/cli.js" },
+  "files": ["src"],
+  "scripts": { "start": "node src/cli.js", "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["git", "visualization", "history", "animation", "cli"],
+  "license": "MIT"
+}
